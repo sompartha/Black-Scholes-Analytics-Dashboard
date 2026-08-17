@@ -4,7 +4,7 @@ A professional quantitative finance platform for option pricing, risk analysis, 
 
 ## 🚀 Live Demo
 
-🌐 https://nejewjpfew.pythonanywhere.com
+🌐 https://sompasdddff.pythonanywhere.com/
 
 ## 💼 Professional Profiles
 
